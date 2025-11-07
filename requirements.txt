@@ -1,0 +1,6 @@
+crewai[tools]>=0.28.0
+langchain-openai>=0.1.6
+python-dotenv>=1.0.1
+pydantic>=2.7.0
+serpapi>=0.1.5
+
